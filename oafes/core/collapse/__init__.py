@@ -1,0 +1,1 @@
+"""Semantic collapse module."""
