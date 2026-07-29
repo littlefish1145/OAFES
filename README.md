@@ -76,7 +76,7 @@ $$
 ## 安装
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/littlefish1145/OAFES.git
 cd OAFES
 pip install -r requirements.txt
 pip install -e .
